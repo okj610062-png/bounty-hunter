@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"></head>
+<body style="margin:0">
+<canvas id="c" width="1200" height="630"></canvas>
+<script>
+var c = document.getElementById('c');
+var x = c.getContext('2d');
+var g = x.createLinearGradient(0,0,1200,630);
+g.addColorStop(0,'#0d1117'); g.addColorStop(1,'#101a2e');
+x.fillStyle=g; x.fillRect(0,0,1200,630);
+x.font='100px serif'; x.fillText('📷💀', 80, 190);
+x.fillStyle='#6faae1'; x.font='bold 72px sans-serif';
+x.fillText('Bounty Hunter', 80, 330);
+x.fillStyle='#e6edf3'; x.font='40px sans-serif';
+x.fillText('Catch the proof pics. Dodge the scams.', 80, 410);
+x.fillStyle='#8b949e'; x.font='32px sans-serif';
+x.fillText('poidh.xyz/base/bounty/1584', 80, 560);
+</script>
+</body></html>
